@@ -1,0 +1,2 @@
+"""Essay Signal application package."""
+
