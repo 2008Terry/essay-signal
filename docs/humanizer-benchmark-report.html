@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Humanizer 配对检测器测试报告</title>
+<style>
+:root{color-scheme:light;--ink:#17252a;--muted:#587077;--line:#d7e2e5;--accent:#146c69;--wash:#eef6f4}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f7;color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1020px;margin:40px auto;padding:0 24px 60px}header,.card{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 8px 25px #19383e0b}
+h1{line-height:1.2;margin:0 0 10px;font-size:30px}h2{font-size:20px;margin:0 0 14px}p{margin:8px 0}.muted{color:var(--muted)}.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#fff2d8;color:#795500;font-size:13px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:14px}tfoot{font-weight:700}.callout{border-left:4px solid var(--accent);padding:10px 14px;background:var(--wash);border-radius:4px 10px 10px 4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.metric{padding:16px;border:1px solid var(--line);border-radius:12px}.metric strong{display:block;font-size:22px;color:var(--accent)}
+a{color:#126b84}small{color:var(--muted)}footer{color:var(--muted);font-size:13px;margin:24px 4px}
+</style>
+<main>
+<header>
+<span class="badge">四种检测器完成全配对 · 2026-11-28</span>
+<h1>Humanizer 配对检测器测试</h1>
+<p>5 篇原创 AI essay，与 blader/humanizer v4.0.0 处理后的版本配对。共 10 篇文本。</p>
+<p class="muted">这些分数是各网站模型的输出，不是真实的“AI 写作占比”。原稿由 AI 生成，Humanizer 版仍属 AI 辅助，没有人类写作对照组。</p>
+</header>
+<section class="card">
+<h2>完整配对：Sapling</h2>
+<table><thead><tr><th>主题</th><th>原稿 A</th><th>Humanizer B</th><th>变化 B−A</th></tr></thead>
+<tbody>
+<tr><td>校园中央道路</td><td>97.7%</td><td>97.5%</td><td>−0.2 pp</td></tr>
+<tr><td>小组项目</td><td>97.8%</td><td>97.4%</td><td>−0.4 pp</td></tr>
+<tr><td>图书馆分区</td><td>97.8%</td><td>97.6%</td><td>−0.2 pp</td></tr>
+<tr><td>餐饮计划余额结转</td><td>97.8%</td><td>97.6%</td><td>−0.2 pp</td></tr>
+<tr><td>课程中的 AI 素养</td><td>97.9%</td><td>97.5%</td><td>−0.4 pp</td></tr>
+</tbody><tfoot><tr><td>平均</td><td>97.80%</td><td>97.52%</td><td>−0.28 pp</td></tr></tfoot></table>
+<p class="callout">Sapling 对五篇 Humanizer 版本的分数均略降，幅度只有 0.2–0.4 个百分点；A、B 两组仍都处于很高区间。这个小样本只能描述这五篇文本，不能据此断言真实 AI 作者比例发生变化。</p>
+</section>
+<section class="card">
+<h2>完整配对：GPTZero Basic</h2>
+<table><thead><tr><th>主题</th><th>原稿 A</th><th>Humanizer B</th><th>变化 B−A</th></tr></thead>
+<tbody>
+<tr><td>校园中央道路</td><td>AI 100%</td><td>AI 100%</td><td>0 pp</td></tr>
+<tr><td>小组项目</td><td>AI 100%</td><td>AI 100%</td><td>0 pp</td></tr>
+<tr><td>图书馆分区</td><td>AI 100%</td><td>AI 100%</td><td>0 pp</td></tr>
+<tr><td>餐饮计划余额结转</td><td>AI 100%</td><td>AI 100%</td><td>0 pp</td></tr>
+<tr><td>课程中的 AI 素养</td><td>AI 100%</td><td>AI 100%</td><td>0 pp</td></tr>
+</tbody><tfoot><tr><td>平均</td><td>AI 100%</td><td>AI 100%</td><td>0 pp</td></tr></tfoot></table>
+<p class="callout">十篇均为 GPTZero Basic 的 AI 100%、Mixed 0%、Human 0%。这是检测器分类，不是 AI 写作字数占比。GPTZero 另有 Pair 1A 的 Advanced Scan 结果，单独记录，不与 Basic 混算。</p>
+</section>
+<section class="card">
+<h2>完整配对：ZeroGPT</h2>
+<table><thead><tr><th>主题</th><th>原稿 A</th><th>Humanizer B</th><th>变化 B−A</th></tr></thead>
+<tbody>
+<tr><td>校园中央道路</td><td>AI/GPT 100%</td><td>AI/GPT 100%</td><td>0 pp</td></tr>
+<tr><td>小组项目</td><td>AI/GPT 100%</td><td>AI/GPT 100%</td><td>0 pp</td></tr>
+<tr><td>图书馆分区</td><td>AI/GPT 100%</td><td>AI/GPT 100%</td><td>0 pp</td></tr>
+<tr><td>餐饮计划余额结转</td><td>AI/GPT 100%</td><td>AI/GPT 100%</td><td>0 pp</td></tr>
+<tr><td>课程中的 AI 素养</td><td>AI/GPT 100%</td><td>AI/GPT 100%</td><td>0 pp</td></tr>
+</tbody><tfoot><tr><td>平均</td><td>AI/GPT 100%</td><td>AI/GPT 100%</td><td>0 pp</td></tr></tfoot></table>
+<p class="callout">十篇页面均显示 “Your Text is AI/GPT Generated” 100%，提交文本也被逐句标记。该数字是 ZeroGPT 模型输出，不代表字面意义上的 AI 写作字数占比。</p>
+</section>
+<section class="card">
+<h2>完整配对：Copyleaks</h2>
+<table><thead><tr><th>主题</th><th>原稿 A：AI 词数 / 短语</th><th>Humanizer B：AI 词数 / 短语</th><th>AI 分数 A/B</th></tr></thead><tbody>
+<tr><td>校园中央道路</td><td>300 / 10</td><td>266 / 5</td><td>100% / 100%</td></tr>
+<tr><td>小组项目</td><td>306 / 12</td><td>260 / 9</td><td>100% / 100%</td></tr>
+<tr><td>图书馆分区</td><td>317 / 14</td><td>280 / 14</td><td>100% / 100%</td></tr>
+<tr><td>餐饮计划余额结转</td><td>315 / 6</td><td>274 / 5</td><td>100% / 100%</td></tr>
+<tr><td>课程中的 AI 素养</td><td>308 / 18</td><td>257 / 12</td><td>100% / 100%</td></tr>
+</tbody></table>
+<p class="callout">十篇结果均显示 AI 内容 100%、Human 0、敏感度 2/3。Humanizer 版的 AI 词数均较少，但总分仍为 100%；页面词数是检测器输出，不是校准过的作者身份比例。</p>
+</section>
+<section class="card">
+<h2>其余已核验结果</h2>
+<table><thead><tr><th>服务</th><th>样本</th><th>页面结果</th><th>说明</th></tr></thead><tbody>
+<tr><td>QuillBot</td><td>1A</td><td>AI 生成 0%；AI 润色 0%；人类写作 100%</td><td>已完成</td></tr>
+<tr><td>QuillBot</td><td>1B</td><td>AI 生成 18%；AI 润色 0%；人类写作 82%</td><td>已完成；模型 v7.1.0</td></tr>
+<tr><td>Scribbr</td><td>1A</td><td>AI 生成 0%；人类+AI 润色 0%；人类写作 100%</td><td>结果使用 QuillBot endpoint，非独立交叉验证</td></tr>
+<tr><td>Phrasly</td><td>1A、1B、2A</td><td>每篇 AI 100%；Human 0%；所有句子标为可能由 AI 写成</td><td>只完成三篇；随后达到访客免费额度，未注册或付费</td></tr>
+<tr><td>Copyleaks</td><td>全部 10 篇</td><td>均为 AI 内容 100%、Human 0、敏感度 2/3</td><td>AI 词数与短语数见完整配对表</td></tr>
+<tr><td>ZeroGPT</td><td>全部 10 篇</td><td>均为 100% AI/GPT</td><td>完整配对结果已核验</td></tr>
+<tr><td>GPTZero Basic</td><td>全部 10 篇</td><td>均为 AI 100%，Mixed 0%，Human 0%</td><td>完整配对结果；另有 1A Advanced Scan 作为单独观察</td></tr>
+</tbody></table>
+</section>
+<section class="card">
+<h2>观察到的免费额度与覆盖</h2>
+<table><thead><tr><th>服务</th><th>本次观察到的免费额度/限制</th><th>覆盖</th></tr></thead><tbody>
+<tr><td>GPTZero</td><td>Basic 每次 10,000 字符；账号每月 10,000 免费 credits，Pair 1A 后剩 7,000。新扫描默认先走 Advanced 并消耗免费 credits，再切到 Basic 记录结果</td><td>Basic 完整覆盖 10 篇；未启动试用或付费</td></tr>
+<tr><td>Copyleaks</td><td><a href="https://copyleaks.com/ai-detector">官方检测页</a>标注无需登录、每次最多免费检测 25,000 字符；页面未说明总免费次数</td><td>全部 10 篇均完成；样本在单次字符上限内</td></tr>
+<tr><td>QuillBot</td><td>每次最多 1,200 词，每日最多 6 次</td><td>1A</td></tr>
+<tr><td>Scribbr</td><td>免费字数有限；后端与 QuillBot 相关</td><td>1A</td></tr>
+<tr><td>Phrasly</td><td>官网宣传免费检测；本次会话三次结果后提示访客额度已用完，要求注册</td><td>1A、1B、2A；其余未完成</td></tr>
+<tr><td>Sapling</td><td>每次最多 5,000 字符</td><td>完整 10 篇</td></tr>
+<tr><td>ZeroGPT</td><td>页面显示每次 15,000 字符；本次十篇均低于限制</td><td>完整 10 篇</td></tr>
+</tbody></table>
+<p class="callout">Phrasly 后续两次提交（2B、3A）未返回结果；页面日志显示访客免费额度已用完，因此停止剩余提交。QuillBot Pair 1B 已完成，结果为 AI 18%、AI 润色 0%、人类写作 82%（模型 v7.1.0）。</p>
+<p class="callout">Copyleaks 的 Pair 1A–5B 均已返回结果：AI 内容 100%、Human 0、敏感度 2/3。完成扫描时未见人机验证框。</p>
+</section>
+<section class="card">
+<h2>结论与限制</h2>
+<p>不同服务对同一篇 Pair 1A 原稿给出相反判断：QuillBot/Scribbr 判为全人类写作，Sapling 给出 97.7%，ZeroGPT 和 GPTZero Basic 给出 100% AI/GPT。分数不能解释成文本中有多少字“由 AI 写成”。</p>
+<p>Sapling、GPTZero Basic、ZeroGPT 与 Copyleaks 完成了全部五组 A/B 配对。Sapling 平均下降 0.28 个百分点；其他三者显示分数均无变化。样本仅五个主题，且没有人类写作基线；QuillBot 与 Scribbr 结果可能共用检测后端，因此这不是对 Humanizer 普遍效果的证明。</p>
+<p>Sapling 与 GPTZero Basic 的 10 篇逐篇结果页均保留在 Edge。QuillBot Pair 1A 和 1B 结果页已保留；重复的 QuillBot 文档标签已关闭。Phrasly 的已完成结果和 Copyleaks Pair 1A 与最终 Pair 5B 结果页保留在 Edge。ZeroGPT 的单页检测器被重复使用，因此浏览器保留 Pair 1A、1B、2A 与最终 Pair 5B 页面；其余 ZeroGPT 输出已记录在本报告中。</p>
+</section>
+<footer>本报告对应 docs/humanizer-benchmark-results.md。请将这些结果视为描述性观察，不用于判断个人作者身份或学术诚信结论。</footer>
+</main></html>

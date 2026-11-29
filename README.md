@@ -39,6 +39,12 @@ Open <http://127.0.0.1:8765>. API keys remain in the local server process; do no
 - [Pangram privacy policy](https://www.pangram.com/privacy-policy)
 - [GPTZero API data-retention FAQ](https://support.gptzero.me/articles/3964919691-are-you-storing-data-from-api-calls)
 
+## Humanizer detector benchmark
+
+- [Interactive HTML report](docs/humanizer-benchmark-report.html)
+- [Detailed results and limitations](docs/humanizer-benchmark-results.md)
+- [Five paired samples](docs/humanizer-benchmark-pairs.md) and [individual detector inputs](benchmark-inputs/README.md)
+
 ## Known limitations
 
 - GPTZero's `mixed` document classification is not converted to either generated or assisted text; it is compared only as a distinct whole-document class.

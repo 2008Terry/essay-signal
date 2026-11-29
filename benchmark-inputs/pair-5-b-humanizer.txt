@@ -1,0 +1,11 @@
+Universities should teach AI literacy across several courses rather than assign the topic to one elective. Students encounter generative tools in writing, coding, design, and research, and each field raises different questions. A writing class can address citation; a programming class can examine correctness and security. One survey course cannot cover every discipline in detail.
+
+Courses can use decisions students already face. In a lab, students might compare an AI explanation with measured results. A writing seminar could examine how a generated summary omits evidence or shifts emphasis. A software team could record which generated code it kept and how it tested that code.
+
+Instructors do not need to become AI researchers to teach these choices. The university could provide a short guide covering privacy, citation, verification, and course policies. Instructors could then add examples from their field and state which uses they allow. Students would learn common responsibilities alongside rules specific to each subject.
+
+Students can also briefly describe how a tool contributed to an assignment. That need not become a long form for every task. A note about what was generated, checked, and revised can show the learning process and help an instructor respond to the work.
+
+An elective can still offer deeper technical or social analysis. It should add to course-level instruction, since many students will never take it but will encounter AI tools during their education or work.
+
+AI literacy belongs where students make decisions about AI. Examples tied to actual assignments connect general principles with the work students do in each course.
