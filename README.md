@@ -41,6 +41,7 @@ Open <http://127.0.0.1:8765>. API keys remain in the local server process; do no
 
 ## Humanizer detector benchmark
 
+- [Benchmark 操作手册：流程、故障处理、当前结论与验证缺口](docs/benchmark-playbook.md)
 - [Interactive HTML report](docs/humanizer-benchmark-report.html)
 - [Detailed results and limitations](docs/humanizer-benchmark-results.md)
 - [Five paired samples](docs/humanizer-benchmark-pairs.md) and [individual detector inputs](benchmark-inputs/README.md)
